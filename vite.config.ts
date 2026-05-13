@@ -6,5 +6,8 @@ import { defineConfig } from "vite";
 import tsConfigPaths from "vite-tsconfig-paths";
 
 export default defineConfig({
+  nitro: {
+    serverDir: "./",
+  },
   plugins: [tsConfigPaths(), tanstackStart(), nitro(), react(), tailwindcss()],
 });
